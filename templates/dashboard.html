@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block title %}
+Dashboard
+{% endblock %}
+
+{% block content %}
+
+<div class="dashboard">
+
+    <h2>Choose a Category</h2>
+
+    <a href="{{url_for('quiz',subject='python')}}" class="dashboardboxes">Python Quiz</a>
+
+    <a href="{{url_for('quiz',subject='java')}}" class="dashboardboxes">Java Quiz</a>
+
+    <a href="{{url_for('quiz',subject='aptitude')}}" class="dashboardboxes">Aptitude Quiz</a>
+
+    <a href="{{url_for('quiz',subject='grammar')}}" class="dashboardboxes">Grammar Quiz</a>
+
+    <br>
+
+    <a href="{{url_for('logout')}}" id="logout">Logout</a>
+
+</div>
+
+{% endblock %}

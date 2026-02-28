@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+
+{% block title %}
+Quiz
+{% endblock %}
+
+{% block content %}
+
+<div class="quiz">
+
+<h2>{{ subject.upper() }} Quiz</h2>
+
+<form method="POST" action="{{ url_for('result', subject=subject) }}">
+
+{% for q in questions %}
+
+    <div>
+
+        <p><b>Q{{ q.q_id }}: {{ q.question }}</b></p>
+
+        {% for option in q.options %}
+
+            <input type="radio"
+                   name="{{ q.q_id }}"
+                   value="{{ loop.index }}"
+                   required>
+
+            {{ option }}
+
+            <br>
+
+        {% endfor %}
+
+    </div>
+
+    <br>
+
+{% endfor %}
+
+<button type="submit" id="enter">Submit Quiz</button>
+
+</form>
+
+</div>
+
+{% endblock %}

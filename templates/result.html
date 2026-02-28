@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+
+{% block title %}
+Result
+{% endblock %}
+
+{% block content %}
+
+<div class="loginpage">
+
+<h2>{{ subject.upper() }} Quiz Result</h2>
+
+<h3>Your Score: {{ score }} / {{ total }}</h3>
+
+<br>
+
+<a href="{{ url_for('dashboard') }}" id="enter">Back to Dashboard</a>
+
+</div>
+
+{% endblock %}

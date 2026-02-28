@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}
+Home Page
+{% endblock %}
+
+{% block content %}
+<div class = "home">
+    <h1> Interview Practise</h1>
+    <p>Improve your interview skills daily.</p>
+    <button id = "login"> <a href = "{{url_for('login')}}" style="color: white;">Login</a></button>
+    <button id = "register"><a href = "{{url_for('register')}}" >Register</a></button>
+
+</div>
+{% endblock %}
+

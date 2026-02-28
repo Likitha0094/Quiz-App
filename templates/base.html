@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>{% block title %}Interview Prep{% endblock %}</title>
+        <link rel = "stylesheet" href = "{{url_for('static',filename = 'css/style.css')}}">
+    </head>
+    <body>
+        <header> 
+            <h1>Interview Prep</h1>
+        </header>
+        <nav>
+            <a href = "/home" id = "pages">Home</a>
+            <a href = "/register" id = "pages">Register</a>
+            <a href = "/login" id = "pages">Login</a>
+            <a href = "/dashboard" id = "pages">Dashboard</a>
+            <a href = "/quiz" id = "pages">Quiz</a>
+            <a href = "/result" id = "pages">Result</a>
+        </nav>
+
+        {% block content %}
+        {% endblock %}
+        <hr>
+        <footer>
+            <p>© 2026 Interview preparation</p>
+        </footer>
+    </body>
+</html>
